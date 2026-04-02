@@ -1,0 +1,95 @@
+<!DOCTYPE html>    
+<html>    
+<head>    
+<title>🎂 Shahid Birthday Blast</title>    
+    
+<style>    
+body {    
+    text-align: center;    
+    font-family: Comic Sans MS;    
+    background: radial-gradient(circle, #ff758c, #ff7eb3);    
+    overflow: hidden;    
+}    
+    
+h1 {    
+    margin-top: 80px;    
+    color: white;    
+    font-size: 45px;    
+    animation: zoom 1s infinite alternate;    
+}    
+    
+@keyframes zoom {    
+    from { transform: scale(1); }    
+    to { transform: scale(1.1); }    
+}    
+    
+h2 {    
+    color: yellow;    
+}    
+    
+/* Clickable Image */
+.gift-img {
+    width: 200px;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: 0.4s;
+}
+
+.gift-img:hover {
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 20px yellow);
+}
+
+/* Text below image */
+.caption {
+    color: white;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* Confetti */    
+.confetti {    
+    position: absolute;    
+    width: 10px;    
+    height: 10px;    
+    top: -10px;    
+    animation: fall linear infinite;    
+}    
+    
+@keyframes fall {    
+    to { transform: translateY(100vh); }    
+}    
+</style>    
+</head>    
+    
+<body>    
+    
+<h1>🎉 Happy Birthday Shahid 🎂😂</h1>    
+    
+<h2>Party dede yrr 😜<br>Ab to buddha ho gaya 😂🔥</h2>    
+    
+<!-- Clickable Gift Image -->
+<img src="duggu bday image.jpeg" 
+     class="gift-img" 
+     onclick="nextPage()">
+
+<div class="caption">😎 Gift nahi chahiye (click karo)</div>
+    
+<script>    
+function nextPage(){    
+    window.location.href="page3.html";    
+}    
+    
+// Confetti    
+for(let i=0;i<150;i++){    
+    let c=document.createElement("div");    
+    c.className="confetti";    
+    c.style.left=Math.random()*100+"vw";    
+    c.style.backgroundColor=["red","yellow","blue","green","pink"][Math.floor(Math.random()*5)];    
+    c.style.animationDuration=(Math.random()*3+2)+"s";    
+    document.body.appendChild(c);    
+}    
+</script>    
+    
+</body>    
+</html>

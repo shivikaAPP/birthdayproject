@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>😂 Duggu Buggu Surprise</title>
+
+<style>
+body {
+    margin: 0;
+    text-align: center;
+    font-family: Comic Sans MS;
+    background: linear-gradient(45deg, #ff6a88, #ffcc70, #6a11cb);
+    overflow: hidden;
+}
+
+/* Glow Heading */
+h1 {
+    margin-top: 80px;
+    color: white;
+    font-size: 35px;
+    animation: glow 1s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px white; }
+    to { text-shadow: 0 0 30px yellow; }
+}
+
+/* Cartoon images */
+.character {
+    width: 150px;
+    animation: jump 1s infinite alternate;
+}
+
+@keyframes jump {
+    from { transform: translateY(0); }
+    to { transform: translateY(-30px); }
+}
+
+/* Button */
+button {
+    padding: 15px 25px;
+    font-size: 20px;
+    border-radius: 25px;
+    background:plum;
+    border: none;
+    cursor: pointer;
+    animation: shake 0.5s infinite;
+}
+
+@keyframes shake {
+    0% { transform: rotate(0); }
+    50% { transform: rotate(5deg); }
+    100% { transform: rotate(-5deg); }
+}
+
+/* Balloons */
+.balloon {
+    position: absolute;
+    width: 50px;
+    height: 70px;
+    border-radius: 50%;
+    animation: float 6s infinite;
+}
+
+@keyframes float {
+    to { transform: translateY(-100vh); }
+}
+</style>
+</head>
+
+<body>
+
+<h1>😂 buggu: Oye Shahid... ready ho ya darr gaye? 😏</h1>
+
+<img src="buggu image.jpeg" class="character">
+
+<br><br>
+
+<button onclick="nextPage()">💥 Click Surprise 💥</button>
+
+<script>
+function nextPage() {
+    window.location.href = "page2.html";
+}
+
+// Balloons
+for(let i=0;i<20;i++){
+    let b=document.createElement("div");
+    b.className="balloon";
+    b.style.left=Math.random()*100+"vw";
+    b.style.background=["red","blue","yellow","green","pink"][Math.floor(Math.random()*5)];
+    b.style.animationDuration=(Math.random()*3+3)+"s";
+    document.body.appendChild(b);
+}
+</script>
+
+</body>
+</html>
